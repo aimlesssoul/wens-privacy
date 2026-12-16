@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wens Privacy Policy</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#222}
+h1{margin-bottom:4px}h2{font-size:1.1rem;margin-top:28px}.date{color:#666;margin-top:0}
+</style>
+</head>
+<body>
+<h1>Wens Privacy Policy</h1>
+<p class="date">Last updated: 16 December 2026</p>
+<p>Wens is a brand of M/S SAWAN ENTERPRISES, based in Saharanpur, Uttar Pradesh, India. This policy explains how the Wens internal business application handles data from Amazon services.</p>
+<h2>About the application</h2>
+<p>A private application used only by M/S SAWAN ENTERPRISES to manage and analyse its own Amazon Seller and Advertising accounts. It is not offered to other sellers or the public.</p>
+<h2>Data the application accesses</h2>
+<p>With the account owner's authorization, the application accesses Amazon Seller and Advertising account information, including sales, orders, inventory, product listings, pricing, financial settlements, advertising spend, keywords and campaign performance. The application is designed to minimize access to personally identifiable information. Any personal information accessed is processed only where necessary and in line with Amazon's policies and applicable law.</p>
+<h2>How the data is used</h2>
+<p>Only for internal business operations, including reporting, financial reconciliation, profitability analysis, inventory management, listing improvement, advertising campaign management, business automation and decision-making.</p>
+<h2>Sharing</h2>
+<p>We do not sell or rent Amazon data. Where necessary, authorized service providers may process data on our behalf for secure hosting, storage, analytics and automation, subject to Amazon's policies, confidentiality obligations and security requirements. Information may also be disclosed where required by law.</p>
+<h2>Storage and security</h2>
+<p>Data is stored on authorized business devices and, where applicable, secure hosting services. Access credentials are kept private and are never published. Access is limited to authorized people and systems, and can be withdrawn at any time from the Amazon account.</p>
+<h2>Keeping and deleting data</h2>
+<p>Data is kept only as long as needed for business purposes or as required by law, and is deleted on request or when no longer needed.</p>
+<h2>This website</h2>
+<p>This page is hosted on GitHub Pages. GitHub may collect technical information, such as visitors' IP addresses, for security purposes under its own privacy policy.</p>
+<h2>Changes</h2>
+<p>Updates to this policy will be posted on this page with a new date.</p>
+<h2>Contact</h2>
+<p><a href="mailto:sawanishpujani2001@gmail.com">sawanishpujani2001@gmail.com</a></p>
+</body>
+</html>
